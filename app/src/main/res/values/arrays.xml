@@ -1,0 +1,135 @@
+<resources>
+    <string-array name="languages_entries">
+        <item>Polski</item>
+        <item>English</item>
+        <item>Español</item>
+        <item>Português do Brasil</item>
+        <item>हिन्दी</item>
+        <item>বাংলা</item>
+        <item>العربية</item>
+        <item>Kiswahili</item>
+        <item>اردو</item>
+        <item>Tiếng Việt</item>
+        <item>Bahasa Indonesia</item>
+        <item>አማርኛ</item>
+        <item>Tagalog</item>
+    </string-array>
+
+    <string-array name="languages_values">
+        <item>PL</item>
+        <item>EN</item>
+        <item>ES</item>
+        <item>PT</item>
+        <item>HI</item>
+        <item>BN</item>
+        <item>AR</item>
+        <item>SW</item>
+        <item>UR</item>
+        <item>VI</item>
+        <item>ID</item>
+        <item>AM</item>
+        <item>TL</item>
+    </string-array>
+
+    <string-array name="speed_entries">
+        <item>Muito devagar</item>
+        <item>Devagar</item>
+        <item>Normal</item>
+        <item>Rápida</item>
+        <item>Muito rápida</item>
+    </string-array>
+
+    <string-array name="speed_values">
+        <item>0.25</item>
+        <item>0.5</item>
+        <item>1.0</item>
+        <item>1.5</item>
+        <item>2.0</item>
+    </string-array>
+
+    <string-array name="voice_engine_entries">
+        <item>Voz do Android</item>
+        <item>Voz do Gemini (internet)</item>
+    </string-array>
+
+    <string-array name="voice_engine_values">
+        <item>android</item>
+        <item>gemini</item>
+    </string-array>
+
+    <string-array name="gemini_voice_entries">
+        <item>Zephyr - Brilhante</item>
+        <item>Puck - Animada</item>
+        <item>Charon - Informativa</item>
+        <item>Kore - Firme</item>
+        <item>Fenrir - Empolgada</item>
+        <item>Leda - Jovem</item>
+        <item>Orus - Firme</item>
+        <item>Aoede - Leve</item>
+        <item>Callirrhoe - Tranquila</item>
+        <item>Autonoe - Brilhante</item>
+        <item>Enceladus - Sussurrante</item>
+        <item>Iapetus - Clara</item>
+        <item>Umbriel - Tranquila</item>
+        <item>Algieba - Suave</item>
+        <item>Despina - Suave</item>
+        <item>Erinome - Clara</item>
+        <item>Algenib - Rouca</item>
+        <item>Rasalgethi - Informativa</item>
+        <item>Laomedeia - Animada</item>
+        <item>Achernar - Macia</item>
+        <item>Alnilam - Firme</item>
+        <item>Schedar - Equilibrada</item>
+        <item>Gacrux - Madura</item>
+        <item>Pulcherrima - Direta</item>
+        <item>Achird - Amigável</item>
+        <item>Zubenelgenubi - Descontraída</item>
+        <item>Vindemiatrix - Delicada</item>
+        <item>Sadachbia - Viva</item>
+        <item>Sadaltager - Sábia</item>
+        <item>Sulafat - Acolhedora</item>
+    </string-array>
+
+    <string-array name="gemini_voice_values">
+        <item>Zephyr</item>
+        <item>Puck</item>
+        <item>Charon</item>
+        <item>Kore</item>
+        <item>Fenrir</item>
+        <item>Leda</item>
+        <item>Orus</item>
+        <item>Aoede</item>
+        <item>Callirrhoe</item>
+        <item>Autonoe</item>
+        <item>Enceladus</item>
+        <item>Iapetus</item>
+        <item>Umbriel</item>
+        <item>Algieba</item>
+        <item>Despina</item>
+        <item>Erinome</item>
+        <item>Algenib</item>
+        <item>Rasalgethi</item>
+        <item>Laomedeia</item>
+        <item>Achernar</item>
+        <item>Alnilam</item>
+        <item>Schedar</item>
+        <item>Gacrux</item>
+        <item>Pulcherrima</item>
+        <item>Achird</item>
+        <item>Zubenelgenubi</item>
+        <item>Vindemiatrix</item>
+        <item>Sadachbia</item>
+        <item>Sadaltager</item>
+        <item>Sulafat</item>
+    </string-array>
+
+    <string-array name="reading_mode_entries">
+        <item>Descrever a tela</item>
+        <item>Ler o texto da tela</item>
+    </string-array>
+
+    <string-array name="reading_mode_values">
+        <item>prompt_read</item>
+        <item>prompt_aloud</item>
+    </string-array>
+</resources>
